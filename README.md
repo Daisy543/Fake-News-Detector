@@ -3,20 +3,11 @@
 A web application that helps users check the credibility of news articles and claims, combining fact-check lookups with AI-assisted reasoning.
 
 ## Team
-- Kiara (Nyuleka Mashicolo) — Full-stack development (React, Node/Express, Supabase)
-- [Friend's name] — Data science / detection approach
-
-## Project Structure
-
-```
-Fake-News-Detector/
-├── frontend/          # React app
-├── backend/           # Node/Express API
-└── docs/              # Architecture decisions, research notes
-```
+- Nyuleka Mashicolo — Full-stack development (React, Node/Express, Supabase)
+- Onthatile Maake — Data science / detection approach (Machine Learning)
 
 ## Status
-🚧 In early development. See `docs/decisions.md` for open design decisions.
+ In early development. See `docs/decisions.md` for open design decisions.
 
 ## Getting Started
 
